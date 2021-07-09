@@ -26,3 +26,8 @@ algunos de ellos son los siguientes:
 
 
 ![](https://www.wnpower.net/mx/wp-content/uploads/sites/8/2018/06/failover.gif)
+
+* **Agilidad**
+> > Azure es una nube de autoservicio, es decir, lo único que tendrás que hacer, es aplicar los servicios con unos cuantos clicks y ajustarlos al instante dependiendo tus necesidades.**Ojo**, tú serás quién configure y administre las aplicaciones que se ejecuten en la nube, esto último es a lo que se refiere a autoservicio. 
+
+* **Elasticidad** 
